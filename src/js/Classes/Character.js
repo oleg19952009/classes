@@ -9,10 +9,13 @@ export default class Character {
 		return this._name;
 	}
 	set name(name) {
-		let lengthName = name.trim().length;
+
 		if (typeof name !== "string") {
-			throw new Error("имя должно быть строкой");
+			throw new Error("Имя должно быть строкой");
 		}
+
+		let lengthName = name.trim().length;
+
 		if (lengthName < 2 || lengthName > 10) {
 			throw new Error("длина имени должна быть больше от 2 до 10 символов");
 		}

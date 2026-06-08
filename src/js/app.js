@@ -6,4 +6,4 @@ import Swordsman from "./Classes/Swordsman";
 import Zombie from "./Classes/Zombie";
 import Magician from "./Classes/Magician";
 import Daemon from "./Classes/Daemon";
-console.log(new Daemon('sd', 'Daemon'));
+console.log(new Character('sd', 'Daemon').type);
